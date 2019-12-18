@@ -217,6 +217,6 @@ Test loss: 0.02538239802838725
 Test accuracy: 0.9919999837875366
 ```
 
-18. That is it, we are done. I hope this document helps someone. These steps definitely helped me to setup Deep learning with Keras on Arch linux with Nvidia GPU. All arch packages are latest versions at the time of writing this. If you have any errors or queries please open issues or add comments with your errors I will try to help. 
+18. That is it, we are done. I hope this document helps someone. These steps definitely helped me to setup Deep learning with Keras on Arch linux with Nvidia GPU. All arch packages are latest versions at the time of writing this. If you have any errors or queries please open issues with your errors I will try to help. 
 
 Happy Deep learning!
