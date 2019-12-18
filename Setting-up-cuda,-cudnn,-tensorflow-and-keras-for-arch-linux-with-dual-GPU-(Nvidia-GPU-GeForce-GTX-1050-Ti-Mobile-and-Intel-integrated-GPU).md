@@ -135,8 +135,10 @@ physical_device_desc: "device: XLA_GPU device"
 ```Shell
 yay -S python-opt-einsum
 ```
-`python-opt-einsum` is an AUR package so you need to install `yay` before install `python-opt-einsum`. You can see what is yay and how to install it at https://www.ostechnix.com/yay-found-yet-another-reliable-aur-helper/
-. After installing `python-opt-einsum` repeat step 13. Hopefully this time you should not get any errors and the step 14 should give an output without errors similar to what you see in step 15.
+  `python-opt-einsum` is an AUR package so you need to install `yay` before install `python-opt-einsum`. You can 
+  see what is yay and how to install it at https://www.ostechnix.com/yay-found-yet-another-reliable-aur-helper/
+  .After installing `python-opt-einsum` repeat step 13. Hopefully this time you should not get any errors and 
+  the step 14 should give an output without errors similar to what you see in step 15.
 
 16. One more important point is, don't install anything with pip, use only offcial arch-packages or AUR packages.
 
@@ -146,12 +148,18 @@ $ git clone https://github.com/fchollet/keras
 $ cd keras
 $ sudo python setup.py install
 ```
-This may take a while, be patient. After it finishes, You can try to run a Keras script, such as this MNIST example:
+  This may take a while, be patient. After it finishes, You can try to run a Keras script, such as this MNIST 
+  example:
 
 ```Shell
 python examples/mnist_cnn.py
 ```
-From the output of above command you can tell whether your GPU is being used of CPU is being used by Keras. The output should look similar to following, observe that the running time of each learning is around 5-10secs on my GeForce GTX 1050 Ti mobile GPU, it could be different for different GPUs, more powerful GPU with more memory might have much better running times. If the running time of each run is close to a minute, then most probably Keras is using your CPU for running the models and you should be able to see the error why GPU ins't loaded when you run the above Keras script with reason. The output of above script is as follows.
+  From the output of above command you can tell whether your GPU is being used of CPU is being used by Keras. 
+  The output should look similar to following, observe that the running time of each learning is around 5-10secs 
+  on my GeForce GTX 1050 Ti mobile GPU, it could be different for different GPUs, more powerful GPU with more 
+  memory might have much better running times. If the running time of each run is close to a minute, then most 
+  probably Keras is using your CPU for running the models and you should be able to see the error why GPU ins't 
+  loaded when you run the above Keras script with reason. The output of above script is as follows.
 
 ```Shell
 Using TensorFlow backend.
